@@ -6,18 +6,9 @@ nohup: ignoring input
 Database already contains data. Skipping initial load.
 Building search index with 1000 films...
 Search index built successfully!
-Building user index with 5 users...
+Building user index with 6 users...
 User index built successfully!
 Server started on port 8080
 Server is running...
 Press Ctrl+C to stop
 
-OPTIONS /api/login
-POST /api/login
-GET /api/films
-OPTIONS /api/admin/users
-GET /api/admin/users
-OPTIONS /api/register
-POST /api/register
-GET /api/films
-GET /api/home_data

@@ -1,6 +1,8 @@
 // Cinelog v2.0 - Complete Implementation
 
-const API_BASE = 'http://localhost:8080/api';
+const API_BASE = window.location.hostname === 'localhost' 
+    ? 'http://localhost:8080/api'
+    : `http://${window.location.hostname}:8080/api`;
 
 let currentUser = null;
 let allFilms = [];

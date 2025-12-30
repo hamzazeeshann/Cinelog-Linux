@@ -8,6 +8,8 @@
 #include <string>
 #include <iostream>
 #include <sstream>
+#include <fstream>
+#include <sys/stat.h>
 
 using namespace std;
 
@@ -129,11 +131,63 @@ private:
         return response.str();
     }
 
+    string serveStaticFile(const string& filePath) {
+        // Map URL paths to actual file paths
+        string actualPath = filePath;
+        
+        if (filePath == "/" || filePath.empty()) {
+            actualPath = "../frontend/index.html";
+        } else if (filePath == "/index.html") {
+            actualPath = "../frontend/index.html";
+        } else if (filePath == "/app.js") {
+            actualPath = "../frontend/app.js";
+        } else if (filePath == "/styles.css") {
+            actualPath = "../frontend/styles.css";
+        }
+        
+        ifstream file(actualPath, ios::binary);
+        if (!file.is_open()) {
+            return buildHTTPResponse(404, "Not Found", "{\"status\":\"error\",\"message\":\"File not found\"}");
+        }
+        
+        // Read entire file
+        file.seekg(0, ios::end);
+        size_t fileSize = file.tellg();
+        file.seekg(0, ios::beg);
+        
+        string fileContent((istreambuf_iterator<char>(file)), istreambuf_iterator<char>());
+        file.close();
+        
+        // Determine content type
+        string contentType = "text/html";
+        if (actualPath.find(".js") != string::npos) {
+            contentType = "application/javascript";
+        } else if (actualPath.find(".css") != string::npos) {
+            contentType = "text/css";
+        }
+        
+        // Build response
+        ostringstream response;
+        response << "HTTP/1.1 200 OK\r\n";
+        response << "Content-Type: " << contentType << "\r\n";
+        response << "Content-Length: " << fileContent.length() << "\r\n";
+        response << "Access-Control-Allow-Origin: *\r\n";
+        response << "\r\n";
+        response << fileContent;
+        
+        return response.str();
+    }
+
     string handleRequest(const HTTPRequest& req) {
         cout << req.method << " " << req.path << endl;
 
         if (req.method == "OPTIONS") {
             return buildHTTPResponse(200, "OK", "");
+        }
+
+        // Serve static files
+        if (req.path == "/" || req.path == "/index.html" || req.path == "/app.js" || req.path == "/styles.css") {
+            return serveStaticFile(req.path);
         }
 
         // Authentication endpoints
