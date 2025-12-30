@@ -1,0 +1,42 @@
+[
+  {
+    "user_id": 1,
+    "username": "admin",
+    "email": "admin@cinelog.com",
+    "password_hash": "admin123",
+    "bio": "System Administrator",
+    "join_date": 1766783671,
+    "isAdmin": true,
+    "avatar_id": 1
+  },
+  {
+    "user_id": 2,
+    "username": "alice",
+    "email": "alice@cinelog.com",
+    "password_hash": "password123",
+    "bio": "Film enthusiast and critic",
+    "join_date": 1766783671,
+    "isAdmin": false,
+    "avatar_id": 2
+  },
+  {
+    "user_id": 3,
+    "username": "bob",
+    "email": "bob@cinelog.com",
+    "password_hash": "password123",
+    "bio": "Movie lover",
+    "join_date": 1766783671,
+    "isAdmin": false,
+    "avatar_id": 3
+  },
+  {
+    "user_id": 4,
+    "username": "charlie",
+    "email": "charlie@cinelog.com",
+    "password_hash": "password123",
+    "bio": "Cinema fan",
+    "join_date": 1766783671,
+    "isAdmin": false,
+    "avatar_id": 4
+  }
+]

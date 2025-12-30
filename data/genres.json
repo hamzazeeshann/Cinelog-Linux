@@ -1,0 +1,90 @@
+[
+  {
+    "genre_id": 1,
+    "name": "Action"
+  },
+  {
+    "genre_id": 2,
+    "name": "Adventure"
+  },
+  {
+    "genre_id": 3,
+    "name": "Animation"
+  },
+  {
+    "genre_id": 4,
+    "name": "Biography"
+  },
+  {
+    "genre_id": 5,
+    "name": "Comedy"
+  },
+  {
+    "genre_id": 6,
+    "name": "Crime"
+  },
+  {
+    "genre_id": 7,
+    "name": "Drama"
+  },
+  {
+    "genre_id": 8,
+    "name": "Family"
+  },
+  {
+    "genre_id": 9,
+    "name": "Fantasy"
+  },
+  {
+    "genre_id": 10,
+    "name": "Film-Noir"
+  },
+  {
+    "genre_id": 11,
+    "name": "History"
+  },
+  {
+    "genre_id": 12,
+    "name": "Horror"
+  },
+  {
+    "genre_id": 13,
+    "name": "Music"
+  },
+  {
+    "genre_id": 14,
+    "name": "Musical"
+  },
+  {
+    "genre_id": 15,
+    "name": "Mystery"
+  },
+  {
+    "genre_id": 16,
+    "name": "Romance"
+  },
+  {
+    "genre_id": 17,
+    "name": "Sci-Fi"
+  },
+  {
+    "genre_id": 18,
+    "name": "Sport"
+  },
+  {
+    "genre_id": 19,
+    "name": "Thriller"
+  },
+  {
+    "genre_id": 20,
+    "name": "Unknown"
+  },
+  {
+    "genre_id": 21,
+    "name": "War"
+  },
+  {
+    "genre_id": 22,
+    "name": "Western"
+  }
+]

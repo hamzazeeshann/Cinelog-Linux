@@ -1,0 +1,530 @@
+[
+  {
+    "log_id": 1,
+    "user_id": 2,
+    "film_id": 76,
+    "rating": 4.0,
+    "review_text": "Absolutely brilliant! A masterpiece.",
+    "log_date": 1750199303
+  },
+  {
+    "log_id": 2,
+    "user_id": 2,
+    "film_id": 183,
+    "rating": 4.0,
+    "review_text": "Exceeded all expectations.",
+    "log_date": 1736867430
+  },
+  {
+    "log_id": 3,
+    "user_id": 2,
+    "film_id": 55,
+    "rating": 5.0,
+    "review_text": "One of the best films I've ever seen.",
+    "log_date": 1755491763
+  },
+  {
+    "log_id": 4,
+    "user_id": 2,
+    "film_id": 251,
+    "rating": 3.5,
+    "review_text": "Powerful and emotional.",
+    "log_date": 1754303860
+  },
+  {
+    "log_id": 5,
+    "user_id": 2,
+    "film_id": 270,
+    "rating": 4.0,
+    "review_text": "Great cinematography and acting.",
+    "log_date": 1735655377
+  },
+  {
+    "log_id": 6,
+    "user_id": 2,
+    "film_id": 37,
+    "rating": 3.5,
+    "review_text": "Great cinematography and acting.",
+    "log_date": 1745252900
+  },
+  {
+    "log_id": 7,
+    "user_id": 2,
+    "film_id": 166,
+    "rating": 4.0,
+    "review_text": "Perfect blend of story and visuals.",
+    "log_date": 1755316513
+  },
+  {
+    "log_id": 8,
+    "user_id": 2,
+    "film_id": 100,
+    "rating": 5.0,
+    "review_text": "Perfect blend of story and visuals.",
+    "log_date": 1748139740
+  },
+  {
+    "log_id": 9,
+    "user_id": 2,
+    "film_id": 115,
+    "rating": 4.0,
+    "review_text": "Absolutely brilliant! A masterpiece.",
+    "log_date": 1748672288
+  },
+  {
+    "log_id": 10,
+    "user_id": 2,
+    "film_id": 34,
+    "rating": 4.0,
+    "review_text": "A must-watch for all film lovers.",
+    "log_date": 1765654313
+  },
+  {
+    "log_id": 11,
+    "user_id": 2,
+    "film_id": 240,
+    "rating": 4.0,
+    "review_text": "Absolutely brilliant! A masterpiece.",
+    "log_date": 1747386662
+  },
+  {
+    "log_id": 12,
+    "user_id": 2,
+    "film_id": 273,
+    "rating": 4.5,
+    "review_text": "Great cinematography and acting.",
+    "log_date": 1750158510
+  },
+  {
+    "log_id": 13,
+    "user_id": 2,
+    "film_id": 212,
+    "rating": 4.5,
+    "review_text": "Simply outstanding!",
+    "log_date": 1748918315
+  },
+  {
+    "log_id": 14,
+    "user_id": 2,
+    "film_id": 153,
+    "rating": 4.5,
+    "review_text": "Exceeded all expectations.",
+    "log_date": 1749040340
+  },
+  {
+    "log_id": 15,
+    "user_id": 2,
+    "film_id": 4,
+    "rating": 5.0,
+    "review_text": "Simply outstanding!",
+    "log_date": 1749256567
+  },
+  {
+    "log_id": 16,
+    "user_id": 2,
+    "film_id": 18,
+    "rating": 5.0,
+    "review_text": "Powerful and emotional.",
+    "log_date": 1754623498
+  },
+  {
+    "log_id": 17,
+    "user_id": 2,
+    "film_id": 72,
+    "rating": 4.0,
+    "review_text": "A must-watch for all film lovers.",
+    "log_date": 1762214721
+  },
+  {
+    "log_id": 18,
+    "user_id": 3,
+    "film_id": 186,
+    "rating": 4.5,
+    "review_text": "Perfect blend of story and visuals.",
+    "log_date": 1754964227
+  },
+  {
+    "log_id": 19,
+    "user_id": 3,
+    "film_id": 290,
+    "rating": 3.5,
+    "review_text": "A timeless classic.",
+    "log_date": 1740705090
+  },
+  {
+    "log_id": 20,
+    "user_id": 3,
+    "film_id": 156,
+    "rating": 4.0,
+    "review_text": "Great cinematography and acting.",
+    "log_date": 1752062443
+  },
+  {
+    "log_id": 21,
+    "user_id": 3,
+    "film_id": 292,
+    "rating": 5.0,
+    "review_text": "An unforgettable experience.",
+    "log_date": 1751854102
+  },
+  {
+    "log_id": 22,
+    "user_id": 3,
+    "film_id": 55,
+    "rating": 3.5,
+    "review_text": "A timeless classic.",
+    "log_date": 1758692869
+  },
+  {
+    "log_id": 23,
+    "user_id": 3,
+    "film_id": 202,
+    "rating": 3.5,
+    "review_text": "An unforgettable experience.",
+    "log_date": 1762244066
+  },
+  {
+    "log_id": 24,
+    "user_id": 3,
+    "film_id": 157,
+    "rating": 3.5,
+    "review_text": "Absolutely brilliant! A masterpiece.",
+    "log_date": 1751372984
+  },
+  {
+    "log_id": 25,
+    "user_id": 3,
+    "film_id": 211,
+    "rating": 4.0,
+    "review_text": "A must-watch for all film lovers.",
+    "log_date": 1737898572
+  },
+  {
+    "log_id": 26,
+    "user_id": 3,
+    "film_id": 56,
+    "rating": 4.0,
+    "review_text": "A timeless classic.",
+    "log_date": 1758395921
+  },
+  {
+    "log_id": 27,
+    "user_id": 3,
+    "film_id": 187,
+    "rating": 4.0,
+    "review_text": "Powerful and emotional.",
+    "log_date": 1763777123
+  },
+  {
+    "log_id": 28,
+    "user_id": 3,
+    "film_id": 49,
+    "rating": 4.0,
+    "review_text": "An unforgettable experience.",
+    "log_date": 1752906217
+  },
+  {
+    "log_id": 29,
+    "user_id": 3,
+    "film_id": 252,
+    "rating": 4.5,
+    "review_text": "An unforgettable experience.",
+    "log_date": 1752870590
+  },
+  {
+    "log_id": 30,
+    "user_id": 3,
+    "film_id": 180,
+    "rating": 4.0,
+    "review_text": "Great cinematography and acting.",
+    "log_date": 1743841655
+  },
+  {
+    "log_id": 31,
+    "user_id": 3,
+    "film_id": 274,
+    "rating": 3.5,
+    "review_text": "An unforgettable experience.",
+    "log_date": 1763796845
+  },
+  {
+    "log_id": 32,
+    "user_id": 3,
+    "film_id": 131,
+    "rating": 5.0,
+    "review_text": "Perfect blend of story and visuals.",
+    "log_date": 1766634596
+  },
+  {
+    "log_id": 33,
+    "user_id": 3,
+    "film_id": 63,
+    "rating": 4.0,
+    "review_text": "Perfect blend of story and visuals.",
+    "log_date": 1759935931
+  },
+  {
+    "log_id": 34,
+    "user_id": 3,
+    "film_id": 88,
+    "rating": 4.5,
+    "review_text": "One of the best films I've ever seen.",
+    "log_date": 1765408460
+  },
+  {
+    "log_id": 35,
+    "user_id": 3,
+    "film_id": 193,
+    "rating": 3.5,
+    "review_text": "Great cinematography and acting.",
+    "log_date": 1747785617
+  },
+  {
+    "log_id": 36,
+    "user_id": 3,
+    "film_id": 51,
+    "rating": 4.5,
+    "review_text": "A timeless classic.",
+    "log_date": 1766291203
+  },
+  {
+    "log_id": 37,
+    "user_id": 3,
+    "film_id": 61,
+    "rating": 4.5,
+    "review_text": "Great cinematography and acting.",
+    "log_date": 1759656068
+  },
+  {
+    "log_id": 38,
+    "user_id": 3,
+    "film_id": 42,
+    "rating": 3.5,
+    "review_text": "A must-watch for all film lovers.",
+    "log_date": 1742442542
+  },
+  {
+    "log_id": 39,
+    "user_id": 3,
+    "film_id": 210,
+    "rating": 4.5,
+    "review_text": "Exceeded all expectations.",
+    "log_date": 1751074351
+  },
+  {
+    "log_id": 40,
+    "user_id": 3,
+    "film_id": 294,
+    "rating": 5.0,
+    "review_text": "Simply outstanding!",
+    "log_date": 1736287079
+  },
+  {
+    "log_id": 41,
+    "user_id": 3,
+    "film_id": 96,
+    "rating": 5.0,
+    "review_text": "Absolutely brilliant! A masterpiece.",
+    "log_date": 1752853994
+  },
+  {
+    "log_id": 42,
+    "user_id": 3,
+    "film_id": 228,
+    "rating": 3.5,
+    "review_text": "A must-watch for all film lovers.",
+    "log_date": 1755702186
+  },
+  {
+    "log_id": 43,
+    "user_id": 3,
+    "film_id": 4,
+    "rating": 5.0,
+    "review_text": "A timeless classic.",
+    "log_date": 1751698136
+  },
+  {
+    "log_id": 44,
+    "user_id": 3,
+    "film_id": 6,
+    "rating": 4.0,
+    "review_text": "A must-watch for all film lovers.",
+    "log_date": 1735634595
+  },
+  {
+    "log_id": 45,
+    "user_id": 4,
+    "film_id": 193,
+    "rating": 4.5,
+    "review_text": "Simply outstanding!",
+    "log_date": 1743550518
+  },
+  {
+    "log_id": 46,
+    "user_id": 4,
+    "film_id": 134,
+    "rating": 4.0,
+    "review_text": "Simply outstanding!",
+    "log_date": 1760591873
+  },
+  {
+    "log_id": 47,
+    "user_id": 4,
+    "film_id": 226,
+    "rating": 5.0,
+    "review_text": "Absolutely brilliant! A masterpiece.",
+    "log_date": 1740066799
+  },
+  {
+    "log_id": 48,
+    "user_id": 4,
+    "film_id": 211,
+    "rating": 5.0,
+    "review_text": "A must-watch for all film lovers.",
+    "log_date": 1743098843
+  },
+  {
+    "log_id": 49,
+    "user_id": 4,
+    "film_id": 288,
+    "rating": 5.0,
+    "review_text": "One of the best films I've ever seen.",
+    "log_date": 1739286309
+  },
+  {
+    "log_id": 50,
+    "user_id": 4,
+    "film_id": 15,
+    "rating": 3.5,
+    "review_text": "An unforgettable experience.",
+    "log_date": 1763208043
+  },
+  {
+    "log_id": 51,
+    "user_id": 4,
+    "film_id": 153,
+    "rating": 4.5,
+    "review_text": "Simply outstanding!",
+    "log_date": 1744517688
+  },
+  {
+    "log_id": 52,
+    "user_id": 4,
+    "film_id": 171,
+    "rating": 5.0,
+    "review_text": "Powerful and emotional.",
+    "log_date": 1759273013
+  },
+  {
+    "log_id": 53,
+    "user_id": 4,
+    "film_id": 41,
+    "rating": 4.5,
+    "review_text": "A timeless classic.",
+    "log_date": 1759682322
+  },
+  {
+    "log_id": 54,
+    "user_id": 4,
+    "film_id": 58,
+    "rating": 5.0,
+    "review_text": "One of the best films I've ever seen.",
+    "log_date": 1748629601
+  },
+  {
+    "log_id": 55,
+    "user_id": 4,
+    "film_id": 107,
+    "rating": 5.0,
+    "review_text": "Great cinematography and acting.",
+    "log_date": 1755857574
+  },
+  {
+    "log_id": 56,
+    "user_id": 4,
+    "film_id": 293,
+    "rating": 3.5,
+    "review_text": "Exceeded all expectations.",
+    "log_date": 1762798901
+  },
+  {
+    "log_id": 57,
+    "user_id": 4,
+    "film_id": 236,
+    "rating": 4.5,
+    "review_text": "An unforgettable experience.",
+    "log_date": 1756421526
+  },
+  {
+    "log_id": 58,
+    "user_id": 4,
+    "film_id": 126,
+    "rating": 5.0,
+    "review_text": "Exceeded all expectations.",
+    "log_date": 1742228637
+  },
+  {
+    "log_id": 59,
+    "user_id": 4,
+    "film_id": 168,
+    "rating": 4.0,
+    "review_text": "An unforgettable experience.",
+    "log_date": 1749127307
+  },
+  {
+    "log_id": 60,
+    "user_id": 4,
+    "film_id": 191,
+    "rating": 5.0,
+    "review_text": "Powerful and emotional.",
+    "log_date": 1754508336
+  },
+  {
+    "log_id": 61,
+    "user_id": 4,
+    "film_id": 188,
+    "rating": 4.5,
+    "review_text": "A timeless classic.",
+    "log_date": 1761653852
+  },
+  {
+    "log_id": 62,
+    "user_id": 4,
+    "film_id": 97,
+    "rating": 4.5,
+    "review_text": "Exceeded all expectations.",
+    "log_date": 1748189671
+  },
+  {
+    "log_id": 63,
+    "user_id": 4,
+    "film_id": 49,
+    "rating": 4.5,
+    "review_text": "A must-watch for all film lovers.",
+    "log_date": 1739964378
+  },
+  {
+    "log_id": 64,
+    "user_id": 4,
+    "film_id": 31,
+    "rating": 4.0,
+    "review_text": "Absolutely brilliant! A masterpiece.",
+    "log_date": 1761624822
+  },
+  {
+    "log_id": 65,
+    "user_id": 4,
+    "film_id": 56,
+    "rating": 4.0,
+    "review_text": "Simply outstanding!",
+    "log_date": 1758898176
+  },
+  {
+    "log_id": 66,
+    "user_id": 4,
+    "film_id": 47,
+    "rating": 5.0,
+    "review_text": "A timeless classic.",
+    "log_date": 1746458529
+  }
+]
