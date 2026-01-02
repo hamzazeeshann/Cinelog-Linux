@@ -1,0 +1,8 @@
+
+cd /home/hamza/Cinelog
+rm -rf bin build *.exe backend/*.exe 2>/dev/null || true
+python3 populator.py
+cd backend
+g++ -std=c++17 -o server src/main.cpp
+./server
+http://localhost:8080

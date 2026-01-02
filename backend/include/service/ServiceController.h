@@ -677,16 +677,19 @@ public:
     }
     
     string getUserNetwork(int userId) {
-        vector<int> following = socialGraph->getFollowing(userId);
-        vector<int> followers = socialGraph->getFollowers(userId);
+        int outCount = 0;
+        int* following = socialGraph->getFollowing(userId, outCount);
+        
+        int followerCount = 0;
+        int* followers = socialGraph->getFollowers(userId, followerCount);
         
         ostringstream json;
         json << "{\"status\":\"success\",\"following\":[";
         
         bool first = true;
-        for (int followedId : following) {
+        for (int i = 0; i < outCount; i++) {
             User user;
-            if (userTree->search(followedId, user)) {
+            if (userTree->search(following[i], user)) {
                 if (!first) json << ",";
                 first = false;
                 json << "{\"user_id\":" << user.user_id
@@ -698,9 +701,9 @@ public:
         json << "],\"followers\":[";
         
         first = true;
-        for (int followerId : followers) {
+        for (int i = 0; i < followerCount; i++) {
             User user;
-            if (userTree->search(followerId, user)) {
+            if (userTree->search(followers[i], user)) {
                 if (!first) json << ",";
                 first = false;
                 json << "{\"user_id\":" << user.user_id
@@ -710,6 +713,11 @@ public:
         }
         
         json << "]}";
+        
+        // Clean up dynamic arrays
+        if (following != nullptr) delete[] following;
+        if (followers != nullptr) delete[] followers;
+        
         return json.str();
     }
     
