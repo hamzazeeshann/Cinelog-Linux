@@ -1,0 +1,9 @@
+Note: Most of this sytem was built on Windows, to see that progress, please go to https://github.com/hamzazeeshann/Cinelog.git
+
+Cinelog is a movie logging web application that I built from scratch as a data structures project. The idea is simple,  users can browse through a collection of films from the IMDB top 1000, log the movies they've watched, rate them, write reviews, and maintain personal lists. It's kind of like Letterboxd but built to demonstrate practical implementations of various data structures.
+
+The backend is written entirely in C++ and runs as an HTTP server on port 8080. I implemented several data structures from scratch including a B-Tree for efficient film storage and retrieval, a HashMap for quick lookups, a Trie for autocomplete search functionality, and a Social Graph to model user connections and interactions. The server handles all the RESTful API endpoints for user authentication, film queries, logging movies, managing lists, and social features like following other users.
+
+On the frontend, I kept it minimal with vanilla HTML, CSS, and JavaScript. The interface lets users sign up, browse films with poster images, search for movies, maintain a diary of watched films, and interact with other users. The data is populated from IMDB's top 1000 movies CSV file using a Python script that processes the information and converts it into JSON format that the C++ backend can work with.
+
+The whole point of this project was to move beyond textbook implementations of data structures and actually use them in a real application that solves practical problems like fast search, efficient data storage, and handling relationships between users and content. Everything from the HTTP server to the data structures is implemented without using external libraries, which made it a challenging but rewarding learning experience.
